@@ -35,6 +35,14 @@ const HomeScreen = ({ navigation }) => {
   const quickActions = [
     {
       id: 1,
+      title: 'AI Support Agent',
+      subtitle: 'Chat with AI advisor',
+      icon: 'chatbubbles',
+      color: COLORS.primary,
+      screen: 'AgentChat'
+    },
+    {
+      id: 2,
       title: 'Voice Journal',
       subtitle: 'Record your thoughts',
       icon: 'mic',
@@ -42,7 +50,7 @@ const HomeScreen = ({ navigation }) => {
       screen: 'VoiceJournal'
     },
     {
-      id: 2,
+      id: 3,
       title: 'Safety Check',
       subtitle: 'Check in with contacts',
       icon: 'shield-checkmark',
@@ -50,7 +58,7 @@ const HomeScreen = ({ navigation }) => {
       screen: 'SafetyCheckin'
     },
     {
-      id: 3,
+      id: 4,
       title: 'Find Support',
       subtitle: 'Locate nearby resources',
       icon: 'location',
@@ -58,7 +66,7 @@ const HomeScreen = ({ navigation }) => {
       screen: 'SupportMap'
     },
     {
-      id: 4,
+      id: 5,
       title: 'Evidence Vault',
       subtitle: 'Secure document storage',
       icon: 'folder-open',

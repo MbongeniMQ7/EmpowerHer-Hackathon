@@ -139,6 +139,12 @@ const AnalyticsDashboardScreen = createSafeComponent(
   'Analytics Dashboard Screen'
 );
 
+// NEW: AI Agent Support Screen (Simple version for testing)
+const AgentChatScreen = createSafeComponent(
+  () => require('../screens/AgentChatScreen_Simple').default,
+  'AI Support Agent Screen'
+);
+
 // Auth Stack Navigator
 const AuthStack = () => (
   <Stack.Navigator 
@@ -225,6 +231,20 @@ const MainTabNavigator = () => (
 const MainStack = () => (
   <Stack.Navigator screenOptions={{ headerShown: false }}>
     <Stack.Screen name="MainTabs" component={MainTabNavigator} />
+    
+    {/* NEW: AI Support Agent */}
+    <Stack.Screen 
+      name="AgentChat" 
+      component={AgentChatScreen}
+      options={{ 
+        headerShown: true,
+        title: 'AI Support Agent',
+        headerStyle: { backgroundColor: '#3498db' },
+        headerTintColor: '#fff',
+        headerTitleStyle: { fontWeight: 'bold' }
+      }}
+    />
+    
     <Stack.Screen name="EmergencySOS" component={EmergencySOSScreen} />
     <Stack.Screen name="EvidenceVault" component={EvidenceVaultScreen} />
     <Stack.Screen name="SafetyCheckin" component={SafetyCheckinScreen} />
